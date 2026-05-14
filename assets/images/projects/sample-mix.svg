@@ -1,0 +1,22 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="32" fill="#06101F"/>
+  <rect x="56" y="56" width="1088" height="648" rx="28" fill="#0A182B" stroke="#183453"/>
+  <rect x="112" y="130" width="976" height="96" rx="22" fill="#0D213B"/>
+  <rect x="112" y="274" width="278" height="344" rx="24" fill="#0B1525"/>
+  <rect x="428" y="274" width="278" height="344" rx="24" fill="#0B1525"/>
+  <rect x="744" y="274" width="344" height="344" rx="24" fill="#0B1525"/>
+  <rect x="154" y="170" width="186" height="18" rx="9" fill="#78F3FF"/>
+  <rect x="370" y="170" width="140" height="18" rx="9" fill="#2C86FF"/>
+  <rect x="540" y="170" width="220" height="18" rx="9" fill="#1A3350"/>
+  <rect x="154" y="338" width="194" height="194" rx="24" fill="#132C48"/>
+  <rect x="470" y="338" width="194" height="194" rx="24" fill="#173A61"/>
+  <rect x="790" y="328" width="254" height="26" rx="13" fill="#3DA9FC"/>
+  <rect x="790" y="382" width="226" height="18" rx="9" fill="#1C3551"/>
+  <rect x="790" y="418" width="254" height="18" rx="9" fill="#1C3551"/>
+  <rect x="790" y="454" width="178" height="18" rx="9" fill="#1C3551"/>
+  <rect x="790" y="534" width="210" height="18" rx="9" fill="#1C3551"/>
+  <rect x="790" y="570" width="170" height="18" rx="9" fill="#1C3551"/>
+  <path d="M250 388L292 430L250 472L208 430L250 388Z" fill="#78F3FF"/>
+  <path d="M566 388L608 430L566 472L524 430L566 388Z" fill="#3DA9FC"/>
+  <text x="114" y="104" fill="#EEF4FF" font-family="Space Grotesk, Arial, sans-serif" font-size="38" font-weight="700">Merch Index System</text>
+</svg>

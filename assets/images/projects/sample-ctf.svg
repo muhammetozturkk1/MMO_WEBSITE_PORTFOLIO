@@ -1,0 +1,17 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="32" fill="#06101E"/>
+  <rect x="56" y="56" width="1088" height="648" rx="28" fill="#0A182B" stroke="#173452"/>
+  <rect x="130" y="148" width="404" height="464" rx="26" fill="#0B1322"/>
+  <rect x="612" y="148" width="458" height="192" rx="26" fill="#0B1322"/>
+  <rect x="612" y="382" width="458" height="230" rx="26" fill="#0B1322"/>
+  <path d="M332 262C332 208.98 374.98 166 428 166V166C481.02 166 524 208.98 524 262V310H332V262Z" fill="#14355C"/>
+  <rect x="286" y="290" width="284" height="214" rx="24" fill="#173B61"/>
+  <circle cx="428" cy="386" r="36" fill="#06101E"/>
+  <rect x="420" y="422" width="16" height="52" rx="8" fill="#06101E"/>
+  <rect x="660" y="204" width="180" height="20" rx="10" fill="#78F3FF"/>
+  <rect x="660" y="252" width="316" height="18" rx="9" fill="#1A3552"/>
+  <rect x="660" y="458" width="214" height="20" rx="10" fill="#3DA9FC"/>
+  <rect x="660" y="506" width="336" height="18" rx="9" fill="#1A3552"/>
+  <rect x="660" y="542" width="260" height="18" rx="9" fill="#1A3552"/>
+  <text x="116" y="106" fill="#EEF4FF" font-family="Space Grotesk, Arial, sans-serif" font-size="38" font-weight="700">CTF Cybersecurity Work</text>
+</svg>

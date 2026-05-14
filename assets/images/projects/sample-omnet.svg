@@ -1,0 +1,18 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="32" fill="#06101F"/>
+  <rect x="60" y="56" width="1080" height="648" rx="28" fill="#09182B" stroke="#183453"/>
+  <circle cx="332" cy="228" r="62" fill="#153864"/>
+  <circle cx="600" cy="154" r="62" fill="#153864"/>
+  <circle cx="868" cy="228" r="62" fill="#153864"/>
+  <circle cx="332" cy="510" r="62" fill="#153864"/>
+  <circle cx="600" cy="584" r="62" fill="#153864"/>
+  <circle cx="868" cy="510" r="62" fill="#153864"/>
+  <path d="M392 210L540 168" stroke="#78F3FF" stroke-width="10"/>
+  <path d="M660 168L808 210" stroke="#78F3FF" stroke-width="10"/>
+  <path d="M332 290V448" stroke="#3DA9FC" stroke-width="10"/>
+  <path d="M868 290V448" stroke="#3DA9FC" stroke-width="10"/>
+  <path d="M392 528L540 570" stroke="#78F3FF" stroke-width="10"/>
+  <path d="M660 570L808 528" stroke="#78F3FF" stroke-width="10"/>
+  <path d="M600 216V522" stroke="#1B3552" stroke-width="10" stroke-dasharray="20 24"/>
+  <text x="116" y="106" fill="#EEF4FF" font-family="Space Grotesk, Arial, sans-serif" font-size="38" font-weight="700">OMNeT++ Lab</text>
+</svg>

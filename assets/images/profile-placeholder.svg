@@ -1,0 +1,38 @@
+<svg width="900" height="1080" viewBox="0 0 900 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1080" rx="48" fill="#06111F"/>
+  <rect x="32" y="32" width="836" height="1016" rx="36" fill="url(#paint0_linear)" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <circle cx="450" cy="360" r="186" fill="url(#paint1_radial)"/>
+  <circle cx="450" cy="318" r="112" fill="#132843"/>
+  <path d="M260 770C260 658.402 350.402 568 462 568H438C549.598 568 640 658.402 640 770V818H260V770Z" fill="#10253D"/>
+  <path d="M308 808C308 704.208 392.208 620 496 620H404C507.792 620 592 704.208 592 808V860H308V808Z" fill="#173B61"/>
+  <circle cx="450" cy="360" r="226" stroke="#3DA9FC" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="10 16"/>
+  <circle cx="450" cy="360" r="266" stroke="#78F3FF" stroke-opacity="0.1" stroke-width="2"/>
+  <g filter="url(#filter0_f)">
+    <circle cx="708" cy="208" r="88" fill="#2B8BFF" fill-opacity="0.46"/>
+  </g>
+  <g filter="url(#filter1_f)">
+    <circle cx="210" cy="874" r="124" fill="#21D4FD" fill-opacity="0.36"/>
+  </g>
+  <rect x="144" y="884" width="612" height="86" rx="24" fill="#081726" stroke="#1A3550"/>
+  <text x="450" y="936" fill="#EEF4FF" font-family="Space Grotesk, Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle">Muhammet Mustafa Ozturk</text>
+  <defs>
+    <filter id="filter0_f" x="480" y="-20" width="456" height="456" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="70" result="effect1_foregroundBlur"/>
+    </filter>
+    <filter id="filter1_f" x="-54" y="610" width="528" height="528" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="70" result="effect1_foregroundBlur"/>
+    </filter>
+    <linearGradient id="paint0_linear" x1="96" y1="96" x2="794" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#0D2948"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 312) rotate(90) scale(234)">
+      <stop stop-color="#1E4F82"/>
+      <stop offset="1" stop-color="#0F2137"/>
+    </radialGradient>
+  </defs>
+</svg>

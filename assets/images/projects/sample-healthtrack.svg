@@ -1,0 +1,20 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="32" fill="#071120"/>
+  <rect x="48" y="52" width="1104" height="656" rx="28" fill="#0D1A30" stroke="#183454"/>
+  <rect x="112" y="122" width="342" height="516" rx="24" fill="#0A1427"/>
+  <rect x="512" y="122" width="580" height="248" rx="24" fill="#09172A"/>
+  <rect x="512" y="410" width="580" height="228" rx="24" fill="#09172A"/>
+  <circle cx="286" cy="264" r="112" fill="#123B64"/>
+  <path d="M286 206V322" stroke="#78F3FF" stroke-width="26" stroke-linecap="round"/>
+  <path d="M228 264H344" stroke="#78F3FF" stroke-width="26" stroke-linecap="round"/>
+  <rect x="202" y="454" width="168" height="22" rx="11" fill="#2E91FF"/>
+  <rect x="166" y="500" width="240" height="18" rx="9" fill="#1D3350"/>
+  <rect x="166" y="534" width="200" height="18" rx="9" fill="#1D3350"/>
+  <rect x="558" y="174" width="160" height="20" rx="10" fill="#78F3FF"/>
+  <rect x="558" y="222" width="488" height="18" rx="9" fill="#1B3552"/>
+  <rect x="558" y="258" width="412" height="18" rx="9" fill="#1B3552"/>
+  <rect x="558" y="462" width="220" height="20" rx="10" fill="#3DA9FC"/>
+  <rect x="558" y="514" width="450" height="18" rx="9" fill="#1B3552"/>
+  <rect x="558" y="550" width="390" height="18" rx="9" fill="#1B3552"/>
+  <text x="112" y="92" fill="#EEF4FF" font-family="Space Grotesk, Arial, sans-serif" font-size="38" font-weight="700">HealthTrack</text>
+</svg>
